@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Proyectos de Proyecta Lleida: levantamientos 3D M3_Banco y M4_Dormitorio en Sketchfab, auditoría crítica de reformas IA y análisis de datos M1/M5.">
+  <title>Proyectos — Proyecta Lleida</title>
+  <link rel="stylesheet" href="css/estil.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Proyecta Lleida — Inicio">
+        <svg class="brand-logo" viewBox="0 0 48 48" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+          <rect x="2" y="2" width="44" height="44" rx="10" fill="#7A1C4B"/>
+          <polygon points="24,9 38,17 24,25 10,17" fill="#FFFFFF" fill-opacity="0.95"/>
+          <polygon points="10,17 24,25 24,39 10,31" fill="#2B5B84"/>
+          <polygon points="38,17 24,25 24,39 38,31" fill="#E9C7D8"/>
+          <polyline points="24,9 24,25 38,17" fill="none" stroke="#7A1C4B" stroke-width="1.5"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Proyecta Lleida</span>
+          <span class="brand-sub">Arquitectura Técnica · Digitalización 3D</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="projectes.html" class="active" aria-current="page">Proyectos</a></li>
+          <li><a href="equip/index.html">Equipo</a></li>
+          <li><a href="contacte.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <span class="eyebrow">Entregables técnicos · M1 · M3 · M4 · M5</span>
+        <h1>Proyectos de Digitalización 3D, Auditoría IA y Análisis de Datos</h1>
+        <p class="lead">
+          Visores interactivos en Sketchfab con validación métrica en campo, estimaciones presupuestarias reproducibles
+          en Google Colab, evaluación constructiva de 3 propuestas de reforma con IA y serie completa de gráficos analíticos.
+        </p>
+        <nav class="anchor-bar" aria-label="Saltar a sección">
+          <a href="#encargo-m3">M3 · Banco exterior</a>
+          <a href="#encargo-m4">M4 · Dormitorio interior</a>
+          <a href="#propuestas-ia">M4 · 3 Propuestas IA</a>
+          <a href="#analisis-datos">M1 + M5 · 6 Gráficos</a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         ENCARGO M3: EXTERIOR (BANCO)
+         ================================================================ -->
+    <section class="section" id="encargo-m3">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-brand">M3 · Encargo Exterior · Escenario C</span>
+          <h2>Levantamiento 3D de elemento singular (<code>M3_Banco</code>)</h2>
+          <p>
+            Digitalización fotogramétrica exterior de un banco monolítico de granito con escalado mediante cinta métrica
+            y control de calidad sobre 3 cotas reales ortogonales (<code>2,00 &times; 0,55 &times; 0,45 m</code>).
+          </p>
+        </div>
+
+        <div class="embed-wrapper">
+          <div class="embed-16x9">
+            <iframe title="M3_ Banco" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/6a37ae02f7cf419a93fe58c6ca98a92d/embed"></iframe>
+          </div>
+          <div class="embed-caption">
+            <span>Visor interactivo 3D — <strong>M3_Banco</strong> (Agisoft Metashape &rarr; Sketchfab)</span>
+            <a class="btn btn-outline" href="https://skfb.ly/pRCEw" target="_blank" rel="noopener noreferrer">Abrir en Sketchfab</a>
+          </div>
+        </div>
+
+        <div class="project-meta">
+          <div class="meta-box">
+            <div class="meta-k">Alineación y cómputo</div>
+            <div class="meta-v">43 / 43 fotos (100 %) · 4,95 min</div>
+          </div>
+          <div class="meta-box">
+            <div class="meta-k">Nube densa / Error medio</div>
+            <div class="meta-v">5 133 151 pts · 1,43 % (0,008 m)</div>
+          </div>
+          <div class="meta-box">
+            <div class="meta-k">Geometría neta Colab</div>
+            <div class="meta-v">3,41 m&sup2; · 0,502 m&sup3; (1 331 kg)</div>
+          </div>
+        </div>
+
+        <div class="callout callout-brand">
+          <strong>Respuesta técnica al cliente (Colab):</strong> para las dimensiones netas medidas sobre la nube
+          <code>2,00 &times; 0,57 &times; 0,44 m</code>, la superficie expuesta (5 caras vistas) asciende a
+          <strong>3,41 m&sup2;</strong> y el volumen a <strong>0,502 m&sup3;</strong> (1 331 kg de granito).
+          El tratamiento de limpieza y protección hidrofugante/antigrafiti (38,72 €/m&sup2;, 21 % IVA incluido)
+          supone un presupuesto estimado de <strong>132,04 €</strong>.
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Parámetro técnico (<code>M3_Banco</code>)</th>
+                <th class="num">Valor medido</th>
+                <th>Referencia / Observación</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Fotos capturadas / alineadas</td>
+                <td class="num">43 / 43 (100,0 %)</td>
+                <td>202,68 MiB en <code>fotos_metashape</code></td>
+              </tr>
+              <tr>
+                <td>Tiempo total de cálculo Metashape</td>
+                <td class="num">297 s (4,95 min)</td>
+                <td>Alineación 87 s · Depth Maps 60 s · Nube 55 s · Malla 28 s · Textura 67 s</td>
+              </tr>
+              <tr>
+                <td>Error relativo medio (3 cotas reales)</td>
+                <td class="num">1,43 % (0,008 m)</td>
+                <td><span class="badge badge-ok">Óptimo (&le; 2 %)</span> · Cotas reales: 2,00 &times; 0,55 &times; 0,45 m</td>
+              </tr>
+              <tr>
+                <td>Superficie expuesta (5 caras) / Volumen</td>
+                <td class="num">3,41 m&sup2; / 0,502 m&sup3;</td>
+                <td>Masa estimada de granito: 1 331 kg</td>
+              </tr>
+              <tr>
+                <td>Presupuesto tratamiento hidrofugante/antigrafiti</td>
+                <td class="num">132,04 €</td>
+                <td>38,72 €/m&sup2; (21 % IVA incluido)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         ENCARGO M4: INTERIOR (DORMITORIO)
+         ================================================================ -->
+    <section class="section section-alt" id="encargo-m4">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-info">M4 · Encargo Interior + Auditoría IA</span>
+          <h2>Levantamiento interior de estancia (<code>M4_Dormitorio</code>)</h2>
+          <p>
+            Captura fotogramétrica interior con marcas de apoyo en paredes lisas para reforzar el emparejamiento,
+            validación métrica sobre puerta, ventana y anchura total, y modelado de mediciones base en Google Colab.
+          </p>
+        </div>
+
+        <div class="embed-wrapper">
+          <div class="embed-16x9">
+            <iframe title="M4_Dormitorio" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/8e71ebf3848347a782b19e381b2be62d/embed"></iframe>
+          </div>
+          <div class="embed-caption">
+            <span>Visor interactivo 3D — <strong>M4_Dormitorio</strong> (Agisoft Metashape &rarr; Sketchfab)</span>
+            <a class="btn btn-outline" href="https://skfb.ly/pRCED" target="_blank" rel="noopener noreferrer">Abrir en Sketchfab</a>
+          </div>
+        </div>
+
+        <div class="project-meta">
+          <div class="meta-box">
+            <div class="meta-k">Alineación y cómputo</div>
+            <div class="meta-v">405 / 409 fotos (99,0 %) · 39,25 min</div>
+          </div>
+          <div class="meta-box">
+            <div class="meta-k">Geometría / Error medio</div>
+            <div class="meta-v">34,76 M pts · 2,70 M caras · 1,72 %</div>
+          </div>
+          <div class="meta-box">
+            <div class="meta-k">Picos de hardware reales</div>
+            <div class="meta-v">20,95 GB RAM · 100 % GPU · 2 345 MB</div>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Medición base en Colab (<code>M4_Dormitorio</code>):</strong> estancia de
+          <code>4,40 &times; 2,50 &times; 2,83 m</code> con una superficie útil de <strong>11,00 m&sup2;</strong> y un
+          volumen interior de <strong>31,13 m&sup3;</strong>. La partida base de acabados (pintura + pavimento laminado +
+          rodapié a 115,85 €/m&sup2;) asciende a <strong>1 274,35 €</strong>, sirviendo como línea base para evaluar
+          las 3 propuestas de reforma con IA.
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Parámetro técnico (<code>M4_Dormitorio</code>)</th>
+                <th class="num">Valor medido</th>
+                <th>Referencia / Observación</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Fotos capturadas / alineadas</td>
+                <td class="num">409 / 405 (99,0 %)</td>
+                <td>1 049,72 MiB en <code>fotos_metashape</code></td>
+              </tr>
+              <tr>
+                <td>Tiempo total de cálculo Metashape</td>
+                <td class="num">2 355 s (39,25 min)</td>
+                <td>Alineación 817 s · Depth Maps 567 s · Nube 524 s · Malla 114 s · Textura 333 s</td>
+              </tr>
+              <tr>
+                <td>Nube densa / Malla 3D</td>
+                <td class="num">34 762 858 pts / 2 702 611 caras</td>
+                <td>Pico RAM sistema 20,95 GB (9,64 GB Metashape) · GPU 100 % · VRAM 2 345 MB</td>
+              </tr>
+              <tr>
+                <td>Error relativo medio (3 cotas reales)</td>
+                <td class="num">1,72 % (0,027 m)</td>
+                <td><span class="badge badge-ok">Óptimo (&le; 2 %)</span> · Puerta 0,87 m · Ventana 1,12 m · Ancho 2,50 m</td>
+              </tr>
+              <tr>
+                <td>Superficie útil / Volumen / Base acabados</td>
+                <td class="num">11,00 m&sup2; / 31,13 m&sup3; / 1 274,35 €</td>
+                <td>115,85 €/m&sup2; (pintura + laminado + rodapié)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         M4: 3 PROPUESTAS DE REFORMA CON IA Y AUDITORÍA CRÍTICA
+         ================================================================ -->
+    <section class="section" id="propuestas-ia">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-warn">M4 · Auditoría Técnica Crítica · IA Generativa</span>
+          <h2>3 Propuestas de reforma con IA y auditoría técnica crítica</h2>
+          <p>
+            Contraste profesional de 3 escenarios conceptuales generados sobre fotografías limpias del dormitorio
+            (sin post-its ni metadatos EXIF) frente a las dimensiones reales validadas en 3D (<code>4,40 &times; 2,50 &times; 2,83 m</code>).
+            Presupuesto medio: <strong>5 316,67 €</strong> &middot; Valoración técnica media: <strong>6,50 / 10</strong>.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="proposal-card">
+            <figure class="proposal-figure">
+              <img src="img/m4-propuesta-1-nordica.jpeg" alt="Propuesta 1 de reforma interior nórdica funcional generada con IA para el dormitorio de 11 m²" loading="lazy">
+              <figcaption class="ai-disclaimer">Imagen generada con IA (Gemini Nano Banana 3) a partir de fotografía del estado actual. No representa el estado actual.</figcaption>
+            </figure>
+            <div class="proposal-body">
+              <div class="proposal-head">
+                <h4>Propuesta 1 · Nórdica funcional</h4>
+                <span class="badge badge-ok">Ejecutable</span>
+              </div>
+              <div class="proposal-metrics">
+                <span>2 500 €</span>
+                <span>Nota: 7,5 / 10</span>
+              </div>
+              <p>
+                <strong>Auditoría técnica:</strong> opción más realista y ejecutable dentro de la geometría existente,
+                corrigiendo la colocación del escritorio delante del radiador y ajustando el paso libre a pies de cama
+                (aprox. 45 cm dentro de los 2,50 m de anchura real).
+              </p>
+            </div>
+          </article>
+
+          <article class="proposal-card">
+            <figure class="proposal-figure">
+              <img src="img/m4-propuesta-2-contemporanea.jpeg" alt="Propuesta 2 de reforma interior contemporánea con armario a medida generada con IA para el dormitorio" loading="lazy">
+              <figcaption class="ai-disclaimer">Imagen generada con IA (Gemini Nano Banana 3) a partir de fotografía del estado actual. No representa el estado actual.</figcaption>
+            </figure>
+            <div class="proposal-body">
+              <div class="proposal-head">
+                <h4>Propuesta 2 · Contemporánea a medida</h4>
+                <span class="badge badge-danger">Inviable</span>
+              </div>
+              <div class="proposal-metrics">
+                <span>5 600 €</span>
+                <span>Nota: 5,5 / 10</span>
+              </div>
+              <p>
+                <strong>Auditoría técnica:</strong> <strong>inviable físicamente</strong> tal como la dibuja la IA en
+                <code>2,50 m</code> reales: cama (2,00 m) + cabecero (0,05 m) + armario (0,60 m) + apertura abatible
+                (0,50 m) exigen <strong>3,15 m mínimos</strong>. Además, hace desaparecer tuberías vistas de calefacción sin obra.
+              </p>
+            </div>
+          </article>
+
+          <article class="proposal-card">
+            <figure class="proposal-figure">
+              <img src="img/m4-propuesta-3-integral.jpeg" alt="Propuesta 3 de reforma integral eficiente minimalista generada con IA para el dormitorio" loading="lazy">
+              <figcaption class="ai-disclaimer">Imagen generada con IA (Gemini Nano Banana 3) a partir de fotografía del estado actual. No representa el estado actual.</figcaption>
+            </figure>
+            <div class="proposal-body">
+              <div class="proposal-head">
+                <h4>Propuesta 3 · Integral eficiente</h4>
+                <span class="badge badge-warn">Condicionada</span>
+              </div>
+              <div class="proposal-metrics">
+                <span>7 850 €</span>
+                <span>Nota: 6,5 / 10</span>
+              </div>
+              <p>
+                <strong>Auditoría técnica:</strong> mejor distribución funcional al liberar la pared derecha y alinear
+                la mejora energética (ventana PVC bajo emisivo + trasdosado térmico), pero exige eliminar la hornacina
+                profunda (~20 cm), resolver la caja de persiana y presupuestar la fontanería del radiador vertical.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Propuesta</th>
+                <th>Enfoque</th>
+                <th class="num">Presupuesto (€)</th>
+                <th>Dimensiones reales</th>
+                <th>Puertas y ventanas</th>
+                <th>Escala mobiliario</th>
+                <th>Construible</th>
+                <th class="num">Nota (/10)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Propuesta 1</strong></td>
+                <td>Económica · Nórdica funcional</td>
+                <td class="num">2 500,00</td>
+                <td>Parcial</td>
+                <td>Sí</td>
+                <td>Parcial</td>
+                <td><span class="badge badge-ok">Sí</span></td>
+                <td class="num">7,5</td>
+              </tr>
+              <tr>
+                <td><strong>Propuesta 2</strong></td>
+                <td>Media · Contemporánea con armario a medida</td>
+                <td class="num">5 600,00</td>
+                <td>No (requiere 3,15 m)</td>
+                <td>Parcial</td>
+                <td>No</td>
+                <td><span class="badge badge-danger">No</span></td>
+                <td class="num">5,5</td>
+              </tr>
+              <tr>
+                <td><strong>Propuesta 3</strong></td>
+                <td>Integral · Estudio-dormitorio eficiente</td>
+                <td class="num">7 850,00</td>
+                <td>Parcial</td>
+                <td>Parcial</td>
+                <td>Parcial</td>
+                <td><span class="badge badge-warn">Parcial</span></td>
+                <td class="num">6,5</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="2">Media de las 3 propuestas auditadas</td>
+                <td class="num">5 316,67</td>
+                <td colspan="4">La IA acelera la visualización, pero requiere verificación métrica 3D obligatoria</td>
+                <td class="num">6,50</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         ANÁLISIS DE DATOS Y VIABILIDAD (M1 + M5)
+         ================================================================ -->
+    <section class="section section-alt" id="analisis-datos">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-brand">M1 · M5 · Ciencia de Datos en Python</span>
+          <h2>Análisis de Datos, Rendimiento y Viabilidad (M1 + M5)</h2>
+          <p>
+            Visualizaciones generadas de forma reproducible en Google Colab a partir de la telemetría real del equipo,
+            las auditorías de almacenamiento, las validaciones métricas, el modelo TCO a 3 años y los 20 545 certificados
+            energéticos oficiales de Lleida (ICAEN).
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://colab.research.google.com/drive/1hxL1lOUEIdDb9NywCkhr_8VJDfI5cJhS?usp=sharing" target="_blank" rel="noopener noreferrer">Abrir Cuaderno Maestro en Google Colab</a>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <article class="chart-card">
+            <figure>
+              <div class="chart-media">
+                <img src="img/g1-tiempos-fase.png" alt="Figura 1: Comparativa de tiempos de procesamiento por fase en Metashape entre M3_Banco y M4_Dormitorio" loading="lazy">
+              </div>
+              <figcaption>
+                <span class="fig-title">Figura 1. Tiempos de procesamiento por fase en Metashape (M3 vs. M4)</span>
+                <span class="fig-desc">El salto de 43 a 409 fotos multiplica por 7,9&times; el cómputo total (de 4,95 min a 39,25 min), concentrando alineación y mapas de profundidad más del 58 % del tiempo.</span>
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="chart-card">
+            <figure>
+              <div class="chart-media">
+                <img src="img/g2-telemetria-ram-gpu.png" alt="Figura 2: Curvas de telemetría real de RAM, CPU, GPU y VRAM durante el procesamiento" loading="lazy">
+              </div>
+              <figcaption>
+                <span class="fig-title">Figura 2. Telemetría real de RAM, CPU, GPU y VRAM durante el cálculo</span>
+                <span class="fig-desc">La RTX 5050 alcanza el 100 % de carga con 2 345 MB de VRAM, mientras el pico de 20,95 GB de RAM del sistema valida la necesidad de equipar 32 GB en proyectos interiores.</span>
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="chart-card">
+            <figure>
+              <div class="chart-media">
+                <img src="img/g3-almacenamiento-proyectos.png" alt="Figura 3: Comparativa de almacenamiento en disco entre fotos, proyecto Metashape y exports" loading="lazy">
+              </div>
+              <figcaption>
+                <span class="fig-title">Figura 3. Comparativa de almacenamiento: fotos, proyecto Metashape y exports</span>
+                <span class="fig-desc">Las capturas y los proyectos <code>.psx+.files</code> superan el 89 % del espacio en disco (1,94 GiB en M4), justificando un respaldo local RAID 1 y copias selectivas en nube.</span>
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="chart-card">
+            <figure>
+              <div class="chart-media">
+                <img src="img/g4-validacion-metrica.png" alt="Figura 4: Error relativo de validación métrica en porcentaje por medida en M3_Banco y M4_Dormitorio" loading="lazy">
+              </div>
+              <figcaption>
+                <span class="fig-title">Figura 4. Validación métrica: error relativo (%) frente a medidas reales</span>
+                <span class="fig-desc">Tanto M3_Banco (1,43 % medio) como M4_Dormitorio (1,72 % medio) se mantienen por debajo del umbral óptimo del 2 % tras corregir la escala física y el sistema de coordenadas.</span>
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="chart-card">
+            <figure>
+              <div class="chart-media">
+                <img src="img/g5-opendata-eficiencia-lleida.png" alt="Figura 5: Distribución Open Data de eficiencia energética de 20 545 edificios certificados en Lleida según ICAEN" loading="lazy">
+              </div>
+              <figcaption>
+                <span class="fig-title">Figura 5. Open Data ICAEN: eficiencia energética de 20 545 edificios en Lleida</span>
+                <span class="fig-desc">El 77,1 % del parque certificado se sitúa en etiquetas E, F o G (88,0 % en edificios anteriores al CTE 2007), confirmando una alta demanda local de rehabilitación energética.</span>
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="chart-card">
+            <figure>
+              <div class="chart-media">
+                <img src="img/g6-desglose-tco-m1.png" alt="Figura 6: Desglose del coste total de propiedad TCO a 3 años del despacho Proyecta Lleida" loading="lazy">
+              </div>
+              <figcaption>
+                <span class="fig-title">Figura 6. Desglose del TCO del despacho a 3 años (CAPEX, licencias y energía)</span>
+                <span class="fig-desc">El TCO total asciende a 6 247,17 € (173,53 €/mes), dominado por licencias (58,7 %) y hardware (39,5 %), mientras el consumo eléctrico a 0,125 €/kWh representa solo el 1,8 %.</span>
+              </figcaption>
+            </figure>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Proyecta Lleida</h3>
+          <p>Estudio técnico simulado de Arquitectura Técnica y Digitalización 3D desarrollado en la asignatura de Informática (EPS · Universitat de Lleida).</p>
+          <p>Autor: <strong>Jeeimy Pierre Rojas Hidalgo</strong></p>
+        </div>
+        <div>
+          <h3>Navegación</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="projectes.html">Proyectos (M3, M4 y M5)</a></li>
+            <li><a href="equip/index.html">Equipo y metodología</a></li>
+            <li><a href="contacte.html">Contacto y ciberseguridad (M2)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Enlaces técnicos</h3>
+          <ul class="footer-links">
+            <li><a href="https://github.com/RojasPierre" target="_blank" rel="noopener noreferrer">GitHub · RojasPierre</a></li>
+            <li><a href="https://sketchfab.com/JeeimyPierre" target="_blank" rel="noopener noreferrer">Sketchfab · Modelos 3D</a></li>
+            <li><a href="https://colab.research.google.com/drive/1hxL1lOUEIdDb9NywCkhr_8VJDfI5cJhS?usp=sharing" target="_blank" rel="noopener noreferrer">Google Colab · Cuaderno Maestro</a></li>
+            <li><a href="mailto:jrh4@alumnes.udl.cat">jrh4@alumnes.udl.cat</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Proyecta Lleida · Proyecto académico EPS-UdL</span>
+        <span>Web estática libre de rastreadores · Imágenes &lt; 500 KB sin metadatos EXIF/GPS</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
